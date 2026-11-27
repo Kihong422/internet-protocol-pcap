@@ -1,2 +1,3 @@
-# internet-protocol-pcap
-스마트폰으로 배우는 인터넷 프로토콜 — Wireshark 실습자료
+# Internet Protocols with a Smartphone
+
+Wireshark practice files for the ebook. [Download the practice ZIP](https://github.com/Kihong422/internet-protocol-pcap/releases/download/v1/internet-protocol-pcap-v1.zip).
